@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sanskar | My Pro Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .container {
+      text-align: center;
+      padding: 50px 20px;
+      animation: fadeIn 2s;
+    }
+
+    h1 {
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .btn {
+      background: white;
+      color: #2c5364;
+      padding: 12px 25px;
+      border-radius: 25px;
+      border: none;
+      cursor: pointer;
+      margin-top: 20px;
+      font-size: 16px;
+    }
+
+    .btn:hover {
+      background: #ddd;
+    }
+
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .contact {
+      background: rgba(255,255,255,0.1);
+      margin: 20px;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>🚀 Sanskar's Website</header>
+
+<div class="container">
+  <h1>Hello, I'm Sanskar 👋</h1>
+  <p>This is my fully free professional website</p>
+  <button class="btn" onclick="showMessage()">Click Me</button>
+  <p id="msg"></p>
+</div>
+
+<div class="section">
+  <h2>✨ About Me</h2>
+  <p>I am building cool projects and learning new skills 🚀</p>
+</div>
+
+<div class="section contact">
+  <h2>📞 Contact Me</h2>
+  <p>📧 Email: psanskar150@gmail.com</p>
+  <p>📱 Phone: 9918565070</p>
+  <p>📸 Instagram: sanskarpndey93</p>
+</div>
+
+<footer>
+  © 2026 Sanskar | Built with GitHub Pages 💯
+</footer>
+
+<script>
+  function showMessage() {
+    document.getElementById("msg").innerHTML = "🔥 Welcome to my pro site!";
+  }
+</script>
+
+</body>
+</html>
